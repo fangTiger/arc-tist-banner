@@ -2,7 +2,7 @@
 
 **A reusable X/Twitter header for the Arc community — and a one-file tool that lets any member make it their own.**
 
-[**→ Open the generator**](https://YOUR-USERNAME.github.io/arc-tist-banner/) · no account, no design software, no network calls.
+[**→ Open the generator**](https://fangtiger.github.io/arc-tist-banner/) · no account, no design software, no network calls.
 
 ![The banner](banner-1500x500.png)
 
@@ -46,7 +46,7 @@ time zone. The light is kept on for whoever hasn't arrived yet.
 
 ### 1. Open it
 
-[Open the tool](https://YOUR-USERNAME.github.io/arc-tist-banner/) in any browser,
+[Open the tool](https://fangtiger.github.io/arc-tist-banner/) in any browser,
 or download `index.html` and double-click it. Everything — artwork, fonts,
 country data — is embedded in that single file, so it works completely offline.
 
