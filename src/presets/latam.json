@@ -1,0 +1,22 @@
+[
+ {
+  "name": "SÃO PAULO",
+  "flag": "🇧🇷",
+  "group": 3
+ },
+ {
+  "name": "BUENOS AIRES",
+  "flag": "🇦🇷",
+  "group": 0
+ },
+ {
+  "name": "MEXICO CITY · BOGOTÁ",
+  "flag": "🇲🇽🇨🇴",
+  "group": 1
+ },
+ {
+  "name": "LIMA · SANTIAGO",
+  "flag": "🇵🇪🇨🇱",
+  "group": 2
+ }
+]

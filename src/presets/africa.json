@@ -1,0 +1,22 @@
+[
+ {
+  "name": "LAGOS",
+  "flag": "🇳🇬",
+  "group": 2
+ },
+ {
+  "name": "NAIROBI · ACCRA",
+  "flag": "🇰🇪🇬🇭",
+  "group": 3
+ },
+ {
+  "name": "CAIRO",
+  "flag": "🇪🇬",
+  "group": 0
+ },
+ {
+  "name": "CAPE TOWN · KIGALI",
+  "flag": "🇿🇦🇷🇼",
+  "group": 1
+ }
+]

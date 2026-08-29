@@ -1,0 +1,22 @@
+[
+ {
+  "name": "TOKYO",
+  "flag": "🇯🇵",
+  "group": 1
+ },
+ {
+  "name": "SEOUL · BANGKOK",
+  "flag": "🇰🇷🇹🇭",
+  "group": 2
+ },
+ {
+  "name": "SINGAPORE",
+  "flag": "🇸🇬",
+  "group": 3
+ },
+ {
+  "name": "JAKARTA · MANILA",
+  "flag": "🇮🇩🇵🇭",
+  "group": 0
+ }
+]
